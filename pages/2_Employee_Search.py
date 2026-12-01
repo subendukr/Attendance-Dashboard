@@ -31,6 +31,8 @@ def status_style(value):
         "A": "#ea2c3c",
         "L": "#d7b133",
         "H": "#28c4e0",
+        "HL": "#28c4e0",
+        "HLD": "#28c4e0",
         "WO": "#4486e9",
         "WFH": "#43e369",
         "P-LT": "#88af39",
@@ -306,7 +308,10 @@ if "Date" in daily_log.columns:
 filter_col, search_col = st.columns(2)
 
 with filter_col:
-    status_filter = st.selectbox("Status Filter", ["All", "P", "A", "L", "H", "WO", "WFH"])
+    status_filter = st.selectbox(
+        "Status Filter",
+        ["All", "P", "P-LT", "P/2", "A", "L", "H", "HL", "HLD", "WO", "OD", "WFH"]
+    )
 
 with search_col:
     search = st.text_input(

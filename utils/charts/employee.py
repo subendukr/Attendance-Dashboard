@@ -272,15 +272,17 @@ def employee_history_chart(df):
         hover_data=["InTime", "OutTime", "WorkHrs", "OTHrs", "Shift"],
         title="Employee Attendance History",
         color_discrete_map={
-            "P": COLORS["Present"],
+            "P": "#53d572",
             "P-LT": "#22C55E",
-            "A": COLORS["Absent"],
-            "L": COLORS["Leave"],
-            "H": COLORS["Holiday"],
-            "HL": COLORS["Holiday"],
-            "WO": "#6B7280",
+            "A": "#ea2c3c",
+            "L": "#d7b133",
+            "H": "#28c4e0",
+            "HL": "#28c4e0",
+            "HLD": "#28c4e0",
+            "WO": "#4486e9",
             "OD": "#0EA5E9",
             "WFH": "#8B5CF6",
+            "P/2": "#30d5bc",
         },
     )
 

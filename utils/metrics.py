@@ -11,7 +11,7 @@ ABSENT_STATUS = {"A"}
 
 LEAVE_STATUS = {"L"}
 
-HOLIDAY_STATUS = {"H", "HL"}
+HOLIDAY_STATUS = {"HLD", "HL", "H"}
 
 
 # =====================================================
